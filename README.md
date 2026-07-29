@@ -112,3 +112,15 @@ pytest tests/
 Las pruebas de `memory.py` usan una base de datos SQLite **en memoria**
 (`:memory:`), por lo que no generan archivos en disco y cada test parte de
 un estado limpio.
+
+
+## Upgrade to Pro
+
+Need more power? The **Pro version** unlocks advanced capabilities: web dashboards, real-time monitoring, scheduled alerts, batch operations, and professional export formats.
+
+[Browse Pro tools on Gumroad](https://alone997.gumroad.com/)
+
+---
+
+*Part of the [Nexus Ecosystem](https://github.com/Alonex-x/Alonex-x).*
+
